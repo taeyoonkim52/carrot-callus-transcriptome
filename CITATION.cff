@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite this reproducibility archive and the original dataset when using these materials."
+message: "Please cite this reproducibility archive and the original dataset when using these materials. See README.md for manuscript authorship."
 type: software
 version: v1.2.0
 doi: "10.5281/zenodo.24293704"

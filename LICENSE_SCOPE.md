@@ -14,6 +14,6 @@ Original analysis code and portability/reporting helpers remain within the origi
 
 ## Current resource attribution
 
-The archive/software creator and current original-code copyright attribution is Tae-Yoon Kim. Archive contributors are Taejin Kim (Methodology) and Seung-Yop Lee (Conceptualization, Writing – review & editing, Supervision). These designations distinguish resource contribution from manuscript authorship.
+The archive/software creator and current original-code copyright attribution is Tae-Yoon Kim. Seung-Yop Lee retains the existing archive contributor designation (Supervisor). Manuscript authorship is recorded in README.md.
 
 The current attribution corrects a prior notice inherited from a superseded manuscript author list. It does not assert a copyright transfer or waiver. Historical release files and notices remain unchanged. The original-code MIT scope and all third-party, derived-data and documentation terms above remain unchanged.

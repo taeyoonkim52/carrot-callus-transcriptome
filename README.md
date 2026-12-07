@@ -14,10 +14,10 @@ Raw FASTQ/SRA files are not redistributed. Original data: Wang et al., BioProjec
 
 ## Citation and roles
 
-Manuscript authors, in order: Tae-Yoon Kim, Taejin Kim and Seung-Yop Lee. Seung-Yop Lee is the corresponding author (sylee@sogang.ac.kr).
+Manuscript authors, in order: Tae-Yoon Kim, Heesung Woo, Joonsoon Kim and Seung-Yop Lee. Joonsoon Kim (jskim@kangwon.ac.kr) and Seung-Yop Lee (sylee@sogang.ac.kr) are joint corresponding authors. Seung-Yop Lee is the submitting author.
 
-The archive/software creator is Tae-Yoon Kim. CITATION.cff cites this analysis resource rather than automatically treating every manuscript author as a software author. Archive contributors, in order, are Taejin Kim (Methodology; DataCite Other) and Seung-Yop Lee (Conceptualization, Writing – review & editing, Supervision; DataCite Supervisor). The controlled DataCite roles are recorded in .zenodo.json, with the full contribution basis in its notes.
+Tae-Yoon Kim is the sole creator of the archived research resource. He performed and managed research data processing, analysis code development, GitHub repository preparation, and Zenodo archive preparation. Seung-Yop Lee retains the existing Supervisor contributor designation. CITATION.cff cites the archived research resource.
 
-Tae-Yoon Kim's confirmed manuscript contributions are Conceptualization, Formal analysis, Validation, Biological interpretation, Writing – review & editing, and Supervision. These manuscript roles are distinct from the archive creator designation; no superseded manuscript roles are restored.
+Manuscript contributions: T.-Y.K.: Conceptualization, Formal analysis, Validation, Biological interpretation, Writing – review & editing, Supervision. H.W.: Methodology. J.K.: Conceptualization, Writing – review & editing. S.-Y.L.: Conceptualization, Writing – review & editing, Supervision.
 
 Historical citation/provenance files and frozen releases retain the metadata recorded at release time; current metadata does not rewrite those snapshots. Adding .zenodo.json on main does not by itself change an existing Zenodo record. See LICENSE_SCOPE.md for code-only MIT and third-party/data/documentation scope.
