@@ -1,0 +1,11 @@
+{
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "python-dateutil": "4.0.0",
+    "tzdata": "2026.6"
+  },
+  "primary_models_refitted": false,
+  "scope": "Targeted array-based validation only; historical primary fitting environment remains unchanged"
+}

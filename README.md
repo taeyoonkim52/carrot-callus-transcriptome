@@ -1,4 +1,14 @@
-# Carrot early callus transcriptome reproducibility release v1.2.0
+# Carrot transcriptome reproducibility v1.3.0
+
+LIGHTWEIGHT v1.3.0 CANDIDATE PREPARED LOCALLY; NOT PUBLISHED. No v1.3.0 public tag, release or version DOI has been created. This is an additive response-reliability and core-threshold validation release for BMC Plant Biology V2, not a replacement primary analysis.
+
+New material is separated in validation/m1_m4_2026/: executable offline analysis/verification scripts, a pinned external archive of 29 processed scientific prerequisites (not included in this GitHub snapshot), 15 original-byte numerical tables, exact environment/commands, input hashes and null-design limitations. See that directory for reproduction. Counts span 86–2,895; five of nine grid settings, including the original, meet the original >=80% stability benchmark. Shared direction is supported internally; exact core size/membership is not invariant. No invalid permutation p value or external validation is claimed.
+
+The original scientific directories and original 968/800 IDs are preserved byte-for-byte. Current CITATION, .zenodo and VERSION metadata consistently use v1.3.0. A new version DOI is not assigned. Commit, tag, release and Zenodo publication remain subject to explicit PI approval; verify the actual new Zenodo DOI before adding it to citation metadata or the manuscript. Existing concept DOI 10.5281/zenodo.23180747 and historical version DOI 10.5281/zenodo.24293704 remain unchanged. A proposal does not create a record or DOI.
+
+## Preserved historical scope and attribution
+
+### Historical v1.2.0
 
 This release retains the original 24-library Day0/Day20 analysis and adds final augmented homology-supported annotation and fixed-prior PyDESeq2 coefficient sensitivity. No new biological experiment, primary FDR or gene-set reselection occurred.
 
@@ -21,3 +31,7 @@ Tae-Yoon Kim is the sole creator of the archived research resource. He performed
 Manuscript contributions: T.-Y.K.: Conceptualization, Formal analysis, Validation, Biological interpretation, Writing – review & editing, Supervision. H.W.: Methodology. J.K.: Conceptualization, Writing – review & editing. S.-Y.L.: Conceptualization, Writing – review & editing, Supervision.
 
 Historical citation/provenance files and frozen releases retain the metadata recorded at release time; current metadata does not rewrite those snapshots. Adding .zenodo.json on main does not by itself change an existing Zenodo record. See LICENSE_SCOPE.md for code-only MIT and third-party/data/documentation scope.
+
+## External data component (local validation, not yet published)
+
+Restore the full processed-input archive with validation/m1_m4_2026/scripts/restore_external_inputs.py before running reproduce.py. DATA_DISTRIBUTION.json pins its SHA256/size. See validation/m1_m4_2026/REPRODUCE.md. GitHub automatic source archiving does not include files absent from Git. A single Zenodo version must contain the lightweight code snapshot plus the external data component; no new version DOI is assigned.

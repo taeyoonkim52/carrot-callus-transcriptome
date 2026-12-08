@@ -16,3 +16,6 @@ venv/
 *.dll
 *.log
 .DS_Store
+
+# External reproducibility inputs, restored from pinned Zenodo data component
+/validation/m1_m4_2026/input_assets/

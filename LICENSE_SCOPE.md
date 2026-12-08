@@ -17,3 +17,7 @@ Original analysis code and portability/reporting helpers remain within the origi
 The archive/software creator and current original-code copyright attribution is Tae-Yoon Kim. Seung-Yop Lee retains the existing archive contributor designation (Supervisor). Manuscript authorship is recorded in README.md.
 
 The current attribution corrects a prior notice inherited from a superseded manuscript author list. It does not assert a copyright transfer or waiver. Historical release files and notices remain unchanged. The original-code MIT scope and all third-party, derived-data and documentation terms above remain unchanged.
+
+## Additive M1 and M4 validation
+
+The original project-code scope above also covers the new project validation and portability scripts in validation/m1_m4_2026/scripts/. Processed expression/model checkpoints and source tables are included for reproducibility and are not a claim of ownership or blanket MIT relicensing of original sequencing data, reference resources, derived data or documentation. Existing third-party terms continue unchanged. Manuscript authorship is not used to infer copyright ownership; LICENSE and creator/contributor attribution are preserved.

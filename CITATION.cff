@@ -1,15 +1,14 @@
 cff-version: 1.2.0
-message: "Please cite this reproducibility archive and the original dataset when using these materials. See README.md for manuscript authorship."
+message: "Stable v1.3.0 metadata prepared locally; not published. See README.md for manuscript authorship and historical published DOI; no v1.3.0 version DOI is assigned."
 type: software
-version: v1.2.0
-doi: "10.5281/zenodo.24293704"
+version: v1.3.0
 repository-code: "https://github.com/taeyoonkim52/carrot-callus-transcriptome"
 title: "Carrot early callus transcriptome reproducibility code and derived data"
 authors:
   - family-names: Kim
     given-names: Tae-Yoon
     email: kimtaey@oregonstate.edu
-abstract: "Retains the original primary analysis and adds final augmented homology-supported annotation and fixed-prior PyDESeq2 coefficient sensitivity with complete source provenance. No new biological experiment, primary FDR or gene-set reselection."
+abstract: "Additive M1 response-reliability and M4 operational-threshold sensitivity, executable code, processed inputs and provenance. Original primary results and original 968/800 memberships are preserved; no invalid permutation significance or external validation is claimed."
 keywords:
   - Daucus carota
   - callus induction

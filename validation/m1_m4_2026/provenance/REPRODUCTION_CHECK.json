@@ -1,0 +1,155 @@
+{
+  "status": "PASS",
+  "clean_venv": true,
+  "system_site_packages": false,
+  "user_site_packages": false,
+  "assembly": "Offline assembly of exact bundled distributions in a new venv, isolated module paths verified; not a claim of a network pip-install test",
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "3.0.1"
+  },
+  "input_files": 29,
+  "tables": [
+    {
+      "table_id": "M1-T1",
+      "file": "02_M1_RESPONSE_MAGNITUDE.tsv",
+      "numerical_match": true,
+      "byte_identical": true,
+      "actual_sha256": "ea948b463825da8cd457d9f469e29585097fd64a026fba118541e6eea66d8a59",
+      "expected_sha256": "ea948b463825da8cd457d9f469e29585097fd64a026fba118541e6eea66d8a59"
+    },
+    {
+      "table_id": "M1-T2",
+      "file": "03_M1_RELIABILITY_ANALYSIS.tsv",
+      "numerical_match": true,
+      "byte_identical": true,
+      "actual_sha256": "6d02141709d8a9ec3044aa053dd24c98b3cd295ae5330a88868f170fe9f4ad50",
+      "expected_sha256": "6d02141709d8a9ec3044aa053dd24c98b3cd295ae5330a88868f170fe9f4ad50"
+    },
+    {
+      "table_id": "M1-T3",
+      "file": "M1_SPLIT_CONFIGURATIONS.tsv",
+      "numerical_match": true,
+      "byte_identical": true,
+      "actual_sha256": "aadd7a1f703ebcd717c4e0b7c0ecebe5d92c3ce066378c5fccfd7f91175a29ba",
+      "expected_sha256": "aadd7a1f703ebcd717c4e0b7c0ecebe5d92c3ce066378c5fccfd7f91175a29ba"
+    },
+    {
+      "table_id": "M1-T4",
+      "file": "M1_PAIRWISE_ATTENUATION.tsv",
+      "numerical_match": true,
+      "byte_identical": true,
+      "actual_sha256": "f811ccdc0927220bb876a61ea916ed7535c5a838182c32bafbc7ac2e7fc7c72b",
+      "expected_sha256": "f811ccdc0927220bb876a61ea916ed7535c5a838182c32bafbc7ac2e7fc7c72b"
+    },
+    {
+      "table_id": "M1-T5",
+      "file": "M1_FULL_SUBSET_CORRELATIONS.tsv",
+      "numerical_match": true,
+      "byte_identical": true,
+      "actual_sha256": "f37326f87aae0b1a70bb1a6778efe1a5c39132715fef5e5953032175a401fcb6",
+      "expected_sha256": "f37326f87aae0b1a70bb1a6778efe1a5c39132715fef5e5953032175a401fcb6"
+    },
+    {
+      "table_id": "M1-T6",
+      "file": "M1_CROSSFIT_SUMMARY.tsv",
+      "numerical_match": true,
+      "byte_identical": true,
+      "actual_sha256": "d379b8502564bbbad8fd0c133268120797ce75bfca84ffaa3a8e90cffa7e1d3e",
+      "expected_sha256": "d379b8502564bbbad8fd0c133268120797ce75bfca84ffaa3a8e90cffa7e1d3e"
+    },
+    {
+      "table_id": "M1-T7",
+      "file": "M1_CROSSFIT_DETAIL.tsv",
+      "numerical_match": true,
+      "byte_identical": true,
+      "actual_sha256": "8d6d447d784cfd0d22cece89568d155dff526e8422a3df4b33fd84224e7004cd",
+      "expected_sha256": "8d6d447d784cfd0d22cece89568d155dff526e8422a3df4b33fd84224e7004cd"
+    },
+    {
+      "table_id": "M1-T8",
+      "file": "M1_BOOTSTRAP_MAGNITUDES.tsv",
+      "numerical_match": true,
+      "byte_identical": true,
+      "actual_sha256": "52d63b1ae949fc4bbd836a325eaabf4bef6d6a44ae00703109d8483bf07926cc",
+      "expected_sha256": "52d63b1ae949fc4bbd836a325eaabf4bef6d6a44ae00703109d8483bf07926cc"
+    },
+    {
+      "table_id": "M4-T1",
+      "file": "05_M4_THRESHOLD_GRID.tsv",
+      "numerical_match": true,
+      "byte_identical": true,
+      "actual_sha256": "e6719f0411892ea4a834d325b1c8e04633409a05b7e8a2a74aa990b9d6021074",
+      "expected_sha256": "e6719f0411892ea4a834d325b1c8e04633409a05b7e8a2a74aa990b9d6021074"
+    },
+    {
+      "table_id": "M4-T2",
+      "file": "06_M4_CORE_OVERLAP.tsv",
+      "numerical_match": true,
+      "byte_identical": true,
+      "actual_sha256": "c606df4c3f499105d3ec8958c2db47d87f1d8d4647c546f64c69525026dd6f7c",
+      "expected_sha256": "c606df4c3f499105d3ec8958c2db47d87f1d8d4647c546f64c69525026dd6f7c"
+    },
+    {
+      "table_id": "M4-T3",
+      "file": "07_M4_STABILITY_ANALYSIS.tsv",
+      "numerical_match": true,
+      "byte_identical": true,
+      "actual_sha256": "8dd7487c602b73100ec5b497f62010f5a6a24be3895e79b8f0f561e18b29716d",
+      "expected_sha256": "8dd7487c602b73100ec5b497f62010f5a6a24be3895e79b8f0f561e18b29716d"
+    },
+    {
+      "table_id": "M4-T4",
+      "file": "M4_GENE_MEMBERSHIP.tsv",
+      "numerical_match": true,
+      "byte_identical": true,
+      "actual_sha256": "10eb788346f2764a9e14b38e05883ba4e78067518cefba97bb783d509f5c8634",
+      "expected_sha256": "10eb788346f2764a9e14b38e05883ba4e78067518cefba97bb783d509f5c8634"
+    },
+    {
+      "table_id": "M4-T5",
+      "file": "M4_GENE_STABILITY.tsv",
+      "numerical_match": true,
+      "byte_identical": true,
+      "actual_sha256": "9d49d8002c3196bdefccc4d1b06a236d9859723a5040d9058114c8782900e33a",
+      "expected_sha256": "9d49d8002c3196bdefccc4d1b06a236d9859723a5040d9058114c8782900e33a"
+    },
+    {
+      "table_id": "M4-T6",
+      "file": "M4_DISH_OMISSION_DETAIL.tsv",
+      "numerical_match": true,
+      "byte_identical": true,
+      "actual_sha256": "b437be8834edb3e4a5c8a9f0a934d650aa957bc06f93436c65cefcce32bb6931",
+      "expected_sha256": "b437be8834edb3e4a5c8a9f0a934d650aa957bc06f93436c65cefcce32bb6931"
+    },
+    {
+      "table_id": "M4-T7",
+      "file": "M4_BOOTSTRAP_DIRECTION_COUNTS.tsv",
+      "numerical_match": true,
+      "byte_identical": true,
+      "actual_sha256": "9ff1cc8c2062f7df100e0f8a7a829d16d892ffc9fad9aadd8e6b0df5dfbe1333",
+      "expected_sha256": "9ff1cc8c2062f7df100e0f8a7a829d16d892ffc9fad9aadd8e6b0df5dfbe1333"
+    }
+  ],
+  "numerical_tolerance": {
+    "rtol": 5e-13,
+    "atol": 5e-13
+  },
+  "primary_fits": 0,
+  "archived_workflow_checks": 14302,
+  "full_source_audit_checks": 14323,
+  "verified_manuscript_display_values": 185,
+  "exact_original_core_IDs": 968,
+  "exact_original_stable_IDs": 800,
+  "core_range": [
+    86,
+    2895
+  ],
+  "grid_benchmark": {
+    "all_settings": 9,
+    "meeting": 5,
+    "nonoriginal_settings": 8,
+    "nonoriginal_meeting": 4
+  }
+}

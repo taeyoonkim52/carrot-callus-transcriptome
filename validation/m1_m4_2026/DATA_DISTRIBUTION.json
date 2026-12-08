@@ -1,0 +1,14 @@
+{
+  "status": "UNPUBLISHED_LOCAL_LIGHTWEIGHT_CANDIDATE",
+  "version": "v1.3.0",
+  "concept_DOI": "10.5281/zenodo.23180747",
+  "new_version_DOI": null,
+  "archive": "CARROT_V1.3.0_FULL_REPRODUCIBILITY_INPUTS.zip",
+  "archive_sha256": "a82ded3895f42f41855b4ab16f1a5a172450d3c7f51fa3958cc8e3a73b2daa7b",
+  "archive_bytes": 47455191,
+  "record_url": null,
+  "asset_url": null,
+  "input_files": 29,
+  "input_bytes": 51794635,
+  "publication_rule": "one existing-concept version containing code snapshot AND full-input asset; integration alone cannot supply external inputs"
+}

@@ -1,7 +1,7 @@
 {
   "title": "Carrot early callus transcriptome reproducibility code and derived data",
   "upload_type": "software",
-  "version": "v1.2.0",
+  "version": "v1.3.0",
   "creators": [
     {
       "name": "Kim, Tae-Yoon"
@@ -13,8 +13,8 @@
       "type": "Supervisor"
     }
   ],
-  "description": "Retains the original primary analysis and adds final augmented homology-supported annotation and fixed-prior PyDESeq2 coefficient sensitivity with complete source provenance. No new biological experiment, primary FDR or gene-set reselection.",
-  "notes": "Manuscript authors, in order: Tae-Yoon Kim, Heesung Woo, Joonsoon Kim and Seung-Yop Lee. Joonsoon Kim (jskim@kangwon.ac.kr) and Seung-Yop Lee (sylee@sogang.ac.kr) are joint corresponding authors. Seung-Yop Lee is the submitting author. Manuscript contributions: T.-Y.K.: Conceptualization, Formal analysis, Validation, Biological interpretation, Writing – review & editing, Supervision. H.W.: Methodology. J.K.: Conceptualization, Writing – review & editing. S.-Y.L.: Conceptualization, Writing – review & editing, Supervision. Tae-Yoon Kim is the sole creator of the archived research resource. He performed and managed research data processing, analysis code development, GitHub repository preparation, and Zenodo archive preparation. Seung-Yop Lee retains the existing DataCite Supervisor contributor designation. The final scientific release remains v1.2.0, commit 22d89ea1c7fdcc878e51549ac76c6a3342c3d3a6, archived at https://doi.org/10.5281/zenodo.24293704 under concept DOI 10.5281/zenodo.23180747. This is a current metadata attribution correction; frozen release files and historical versions remain unchanged. MIT applies only to original project software/code under LICENSE_SCOPE.md. Third-party terms remain unchanged; no blanket derived-data/documentation license is asserted.",
+  "description": "Additive M1 response-reliability and M4 core-threshold sensitivity, reproducible scripts, all processed scientific prerequisites and exact source tables. Original 24-library primary results, 24,961-gene universe, 15,053 interactions, 968 core IDs and 800 stable IDs are unchanged. Counts vary from 86 to 2,895 across nine operational settings; five meet the original 80% stability benchmark. Internal, selection-conditioned sensitivities do not establish external validation, a noise ceiling or a valid permutation p value.",
+  "notes": "Stable v1.3.0 metadata prepared locally; NOT PUBLISHED. No new version DOI is assigned. Existing concept DOI 10.5281/zenodo.23180747 and historical v1.2.0 DOI 10.5281/zenodo.24293704 are preserved; use the existing concept new-version workflow only after PI approval. Archive creator: Tae-Yoon Kim. Verified contributor: Seung-Yop Lee (Supervisor). Manuscript authors: Tae-Yoon Kim, Heesung Woo, Joonsoon Kim, Seung-Yop Lee. Joonsoon Kim and Seung-Yop Lee are joint corresponding authors; Seung-Yop Lee is submitting author. Archive contribution is separate from manuscript authorship and does not infer copyright ownership. MIT applies only to original project software under LICENSE_SCOPE.md; no blanket derived-data/documentation or third-party license is asserted. LIGHTWEIGHT LOCAL CANDIDATE: the GitHub source snapshot omits 29 input_assets files. One existing-concept Zenodo version must additionally contain the pinned full-input archive in DATA_DISTRIBUTION.json. GitHub integration by itself cannot archive those absent inputs. No new record/DOI has been created.",
   "license": "mit",
   "access_right": "open",
   "keywords": [
@@ -24,7 +24,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://github.com/taeyoonkim52/carrot-callus-transcriptome/tree/v1.2.0",
+      "identifier": "https://github.com/taeyoonkim52/carrot-callus-transcriptome",
       "relation": "isSupplementTo",
       "resource_type": "software",
       "scheme": "url"

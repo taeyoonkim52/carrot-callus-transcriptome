@@ -1,9 +1,15 @@
 {
-  "version": "v1.2.0",
-  "scope": "Final additional annotation and conditional coefficient sensitivity; primary unchanged",
-  "concept_DOI": "10.5281/zenodo.23180747",
-  "version_DOI": "See published v1.2.0 release after Zenodo archival assignment",
-  "primary_FDR_changed": false,
-  "primary_gene_sets_changed": false,
-  "new_biological_experiment": false
+  "published": false,
+  "version_DOI": null,
+  "existing_concept_DOI": "10.5281/zenodo.23180747",
+  "historical_v1_2_DOI": "10.5281/zenodo.24293704",
+  "primary_results_changed": false,
+  "original_core_membership_changed": false,
+  "new_biological_experiment": false,
+  "version": "v1.3.0",
+  "stage": "LIGHTWEIGHT_LOCAL_TEST",
+  "source_candidate": "v1.3.0-rc1",
+  "distribution": "GitHub code + one Zenodo version with complete external data component",
+  "full_data_archive": "CARROT_V1.3.0_FULL_REPRODUCIBILITY_INPUTS.zip",
+  "full_data_archive_sha256": "a82ded3895f42f41855b4ab16f1a5a172450d3c7f51fa3958cc8e3a73b2daa7b"
 }

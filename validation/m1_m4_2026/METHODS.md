@@ -1,0 +1,21 @@
+# Methods
+
+Frozen lengthScaledTPM-based CPM uses original full-library totals before restricting to 24,961 genes. Y = log2(CPM+1). Each genotype response is its three-dish Day20 mean minus its three-dish Day0 mean; RMS is sqrt(mean(response squared)), not RMS of fitted NB fold changes. Use 2,000 within-genotype/time whole-dish bootstrap draws, seed 20261005, and percentile 2.5/97.5 bounds conditional on the three observed dishes. Genes are fixed measured features, not biological replicates. Cross-time physical culture pairing and batch allocation remain unknown; retain the frozen unpaired design.
+
+For each genotype, 18 all-dish disjoint partitions cover (1,1) vs (2,2) and (1,2) vs (2,1) endpoint allocations. Eighteen additional one-versus-one partitions leave one unused dish per endpoint. Correlate the two response profiles. Configurations reuse samples; do not calculate independent-replicate significance from them or call split correlations a noise ceiling. The column independent_partitions_per_scheme counts configurations disjoint within a split, not independent experiments.
+
+Expression support requires CPM>=1 or >=5 in two of three dishes at Day0 in every genotype or at both times in every cell. Full-data BOTH-pair absolute-response cutoffs 0.3/0.5/1 are explicitly same-contrast selection-biased sensitivities. For each pair, 81 held-out configurations use two training dishes and one held-out dish per endpoint. Training expression support is CPM>=1 in at least one of two dishes at all four relevant endpoints. Seven rules comprise no-response-selection control and BOTH/EITHER pair support at absolute training response 0.3/0.5/1. Correlations use disjoint held-out contrasts. Split quantiles are descriptive, not CIs; shared full-data preprocessing/universe prevents end-to-end independent validation.
+
+Illustrative reliability is one minus centered sampling-noise variance divided by observed centered response-profile variance. Sampling noise sums across times the mean across-gene within-cell variance of across-gene-centered dish profiles divided by three. Divide pair r by sqrt(reliability_a*reliability_b) only for positive estimates, under conditional independent additive errors. Do not call it a validated latent reliability or rule out systematic errors. The primary correlations are not replaced.
+
+Core grid: minimum absolute primary fitted log2FC 0.3/0.5/1 and maximum across-genotype response range 0.75/1/1.5, always same fitted direction in all four genotypes and unchanged balanced-time FDR<=0.05. Grid rules are operational and not prospectively preregistered. Report all nine settings without optimizing a result. Jaccard is intersection/union; universe fractions use 24,961 and original-core retention uses 968.
+
+Recompute all-four original-direction recurrence for all 2,895 union candidates in transformed-response bootstraps; do not copy old-core flags. Reevaluate every full criterion, including omission-specific balanced-time FDR, in 24 verified saved 23-library omission fits. Gene stability requires >=90% bootstrap direction recurrence and >=80% omission retention. A grid cell meets the original core-level benchmark if >=80% of its candidates meet both conditions. Bootstrap direction is not full NB/FDR reselection; balanced-time FDR is not an all-four-genotypes nonzero-effect certification. Full primary NB models are not refitted here. See null-design assessment for why no permutation significance is reported.
+
+## Lightweight distribution prerequisite
+
+This Git snapshot deliberately omits 29 input_assets files. Acquire CARROT_V1.3.0_FULL_REPRODUCIBILITY_INPUTS.zip from the verified future Zenodo version (URL/DOI unassigned at local preparation), check the full archive SHA256 in DATA_DISTRIBUTION.json, then run:
+
+    python validation/m1_m4_2026/scripts/restore_external_inputs.py --archive /absolute/path/CARROT_V1.3.0_FULL_REPRODUCIBILITY_INPUTS.zip
+
+After RESTORE PASS, execute the unchanged reproduce.py command above. Optional --url accepts an explicit HTTPS asset URL and enforces the same pinned bytes/hash. Do not guess a DOI. The archive restores exactly the original relative input_assets names; full scientific provenance remains SOURCE_INPUTS.tsv.
